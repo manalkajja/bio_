@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+
+}
+
+h1{
+padding: 10px;
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+.hero {
+    background: #abdbaf;
+    padding: 80px 0;
+}
+
+
+.product .card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.product .card img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+  
+}
+
+
+.product .card button {
+    margin-top: auto;
+}
+.product .card h5,
+.product .card p{
+    margin-bottom: 8px;
+}
+.product .card {
+    transition: transform 0.3s ease, box-shadow 0.4s ease;
+}
+.product .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.ajouter-btn {
+  font-size: 14px;
+  font-weight: 500;
+  padding: 10px 0;
+}
+
+
+
+.hero {
+    background: #42844c;
+    color: rgb(255, 255, 255);
+    padding: 60px 0;
+}
+.card img {
+    height: 180px;
+    object-fit: cover;
+}
+form button:hover {
+    background-color: #6fd478;
+}
+.reviews {
+    padding: 40px;
+    text-align: center;
+}
+
+.review-card {
+    display: inline-block;
+    width: 250px;
+    background: rgb(255, 255, 255);
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #4bd254;
+}
+
+.review-card span {
+    color: #ffaa0d;
+}
+
+
+.contact {
+    padding: 40px;
+    text-align: center;
+}
